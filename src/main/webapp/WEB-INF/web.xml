@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="6.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+
+    <display-name>SCRMS</display-name>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>scrms.servlets.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentServlet</servlet-name>
+        <servlet-class>scrms.servlets.StudentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentServlet</servlet-name>
+        <url-pattern>/student</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>FacultyServlet</servlet-name>
+        <servlet-class>scrms.servlets.FacultyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FacultyServlet</servlet-name>
+        <url-pattern>/faculty</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AdminServlet</servlet-name>
+        <servlet-class>scrms.servlets.AdminServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminServlet</servlet-name>
+        <url-pattern>/admin</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>MaintenanceServlet</servlet-name>
+        <servlet-class>scrms.servlets.MaintenanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MaintenanceServlet</servlet-name>
+        <url-pattern>/maintenance</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PredictionServlet</servlet-name>
+        <servlet-class>scrms.servlets.PredictionServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PredictionServlet</servlet-name>
+        <url-pattern>/predict</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>MarksServlet</servlet-name>
+        <servlet-class>scrms.servlets.MarksServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MarksServlet</servlet-name>
+        <url-pattern>/marks</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AIServiceServlet</servlet-name>
+        <servlet-class>scrms.servlets.AIServiceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AIServiceServlet</servlet-name>
+        <url-pattern>/ai</url-pattern>
+    </servlet-mapping>
+
+    <!-- JSP Mappings -->
+    <servlet>
+        <servlet-name>LoginJSP</servlet-name>
+        <jsp-file>/jsp/login.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginJSP</servlet-name>
+        <url-pattern>/login.jsp</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentDashboardJSP</servlet-name>
+        <jsp-file>/jsp/studentDashboard.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentDashboardJSP</servlet-name>
+        <url-pattern>/jsp/studentDashboard.jsp</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>FacultyDashboardJSP</servlet-name>
+        <jsp-file>/jsp/facultyDashboard.jsp</jsp-file>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FacultyDashboardJSP</servlet-name>
+        <url-pattern>/jsp/facultyDashboard.jsp</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
